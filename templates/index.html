@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TextToQuiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TextToQuiz</h1>
+            <p>Transform your documents into interactive quizzes instantly.</p>
+        </header>
+        
+        <div class="upload-section">
+            <form action="/upload" method="post" enctype="multipart/form-data" class="upload-form">
+                <div class="file-input-wrapper">
+                    <input type="file" name="file" id="file" accept=".txt,.pdf" required>
+                    <label for="file">Choose a file (PDF or TXT)</label>
+                </div>
+                <button type="submit" class="btn-primary">Generate Quiz</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

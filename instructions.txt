@@ -1,0 +1,24 @@
+Overview
+Have you ever wondered…what if the mock quizzes come with the chapters you want to cover, making your night out 
+worth it without making you forget the topic, and with correcting you, making sure you understand in a good way, 
+making you more efficient by adding reason of the mistakes to better understand the topics. If the pdf or the doc 
+you are reading or prep-ing for a Test/ Exam/pop quiz, you might be expecting to slay the exam. No worries at all, 
+my mates, I am going to make your wish come true... This website is for all the members who want a better understanding 
+of their topics and to test their knowledge.
+ Goals
+Making a website bug-free 
+To create simplified reasoning for the mistaken questions
+Questioning users think in a critical way to answer the quiz 
+Creating  MCQs, Fill-in-the blanks, and match the following(if possible crossword puzzle) from the wrapper 
+Specifications
+Quizzes consist of MCQs, Fill-in-the blanks, and match the following(if possible crossword puzzle)
+Really Helpful for the students and learners friendly 
+
+User Requirements:
+1. I want website to be user-friendly and easy to navigate
+2. I want website to be responsive
+3. I want website to be bug-free
+4. I want website to be secure
+5. I want website to be fast and efficient
+6. I want website to provide giving the options for the users for the flexibility of the quiz
+7. I want website to be 
